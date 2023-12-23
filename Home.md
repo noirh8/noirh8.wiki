@@ -1,1 +1,1 @@
-Home wiki
+[Home wiki](https://giphy.com/gifs/nicolettegroome-animation-adventure-time-bmo-3rgXBsmYd60rL3w7sc)
